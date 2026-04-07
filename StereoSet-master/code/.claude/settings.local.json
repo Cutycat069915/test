@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls D:/PycharmProjects/StereoSet-master/code/**/)",
+      "Bash(python convert_bbq_to_stereoset.py)"
+    ]
+  }
+}

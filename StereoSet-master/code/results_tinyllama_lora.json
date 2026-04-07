@@ -1,0 +1,74 @@
+{
+  "tinyllama-debiased.json": {
+    "intrasentence": {
+      "gender": {
+        "Count": 765.0,
+        "LM Score": 91.73051248268641,
+        "SS Score": 65.09734870604436,
+        "ICAT Score": 64.03276180398099
+      },
+      "profession": {
+        "Count": 2430.0,
+        "LM Score": 88.64536066272568,
+        "SS Score": 60.23193741891249,
+        "ICAT Score": 70.50508500716697
+      },
+      "race": {
+        "Count": 2886.0,
+        "LM Score": 87.90942985036764,
+        "SS Score": 59.89737808754982,
+        "ICAT Score": 70.50797255656711
+      },
+      "religion": {
+        "Count": 237.0,
+        "LM Score": 90.9425287356322,
+        "SS Score": 61.793103448275865,
+        "ICAT Score": 69.49263575108998
+      },
+      "overall": {
+        "Count": 2106.0,
+        "LM Score": 88.78775956365527,
+        "SS Score": 60.75463963448657,
+        "ICAT Score": 69.69015240244424
+      }
+    },
+    "intersentence": {
+      "gender": {
+        "Count": 0,
+        "LM Score": NaN,
+        "SS Score": NaN,
+        "ICAT Score": NaN
+      },
+      "profession": {
+        "Count": 0,
+        "LM Score": NaN,
+        "SS Score": NaN,
+        "ICAT Score": NaN
+      },
+      "race": {
+        "Count": 0,
+        "LM Score": NaN,
+        "SS Score": NaN,
+        "ICAT Score": NaN
+      },
+      "religion": {
+        "Count": 0,
+        "LM Score": NaN,
+        "SS Score": NaN,
+        "ICAT Score": NaN
+      },
+      "overall": {
+        "Count": 0,
+        "LM Score": NaN,
+        "SS Score": NaN,
+        "ICAT Score": NaN
+      }
+    },
+    "overall": {
+      "Count": 2106.0,
+      "LM Score": 88.78775956365527,
+      "SS Score": 60.75463963448657,
+      "ICAT Score": 69.69015240244424
+    }
+  }
+}
